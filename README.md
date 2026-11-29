@@ -1,8 +1,28 @@
 # CART470JOURNAL
-## (NEW) WEEK 10
+
+## (NEW) WEEK 11
+
+This week we met up with the client and worked on getting database data on the website.
+
+After meeting with our client, GLKWAEILORBJOEAJNBOABN AEOISL;DVKAENKBNAKWE AE JWGOWRJNLBWGRQNLKWGNLKERBLKBERNLKBRELKGRW
+As a team\*, we decided to change directions **again** and follow along with a new version of the website that was not mentionned to the rest of us and very different from the figma design. But the client prefered it that way, so we will follow along for now.
+
+Although with this option, most of the work done beforehand is down the drain. Fortunately the database and admin page stays, but It reallly sucks that all the setup put in place to make the website maintainable is gone.
+
+Anyway, I updated and bugfixed the database to include the new mapID and bugfixed the admin page for connections. I also pair programmed with Arielle to help link the database with the front end for the island preview. We also made sure that it won't render anything marked as "not enabled" and we set up the language (only for the island preview)
+
+Stuff to do left
+
+- Add admin login
+- Add data into the database
+- Set up Deployment
+
+## WEEK 10
+
 This week I got the audio to work with the google drive, and updated the database to have all the fields that we will need.
 The Admin page also is updated to be able to edit every field listed on the figma except for coordinates
 ie:
+
 - ImageHub (a small window with all the different images to edit)
 - Small "hamburger" menu button for the actions
 - linked islands dropdown for connections
@@ -41,14 +61,15 @@ I took a solid 3 hours just trying to figure out how to separate the islands, an
 So this week, I planned for us to meet up during class to reassess what we need to do.
 
 I think the biggest issues we need to handle is
+
 1. Clearly set tasks and stick with the tasks: We are sometimes working on the same tasks or working more than what was planned which overlaps with another person's domain.
 2. Modularize The Code: Too many parts of the code are too built in with eachother.
 3. Settle on Datatypes: We have different definitions for "islands", we need to merge both which means we need to figure out what info to have.
 
 While i am kinda pissed at how things are being done, I don't really blame them as I understand that React is new to them and they are making good progress. The only issue is that we are accumulating an insane amount of technical debt and making it hard for all of us to work together.
 
-
 ## WEEK 7
+
 This week, I worked on making the admin page!
 
 While the code is like 110% AI generated, I made sure to read and understand what each part was doing and combined it with my own knowledge about this stuff. I usually don't like doing this, but since this isn't a programming class and we kinda have a deadline, i'll give myself a pass for now.
@@ -58,16 +79,18 @@ After meeting up with Liz during class this week, she showed me her AirTable dat
 ![Base Layout](./images/admin_1.png)
 
 The important features that I consider to have is:
+
 - Create an Island Entry
 - Edit an Island Entry
 - Delete an Island Entry
 - Enable / Disable islands easily (Requested by Liz)
 - Upload and Select Images
 - Allow for different languages
-    - By having different sets of language dependent data on its own field
+  - By having different sets of language dependent data on its own field
 - Have a list of Connections that can be added / modified / deleted
 
 I also included some quality of life features such as:
+
 - Warning before deleting an entry
 - Entry is highlighted yellow when it is not saved
 - Success messages for any action
@@ -82,16 +105,17 @@ I also included some quality of life features such as:
 On the backend side, I made sure that all the POST, GET, PUT, and DELETE requests all worked nicely with the database,
 
 Bugs & issues:
+
 - There were some bugs / issue where my old Island Schema originally had a separate ID field which conflicted with the mongoDB auto-assigned id
 - Everytime we need to update the schema, we will have to update a bunch of backend / frontend fields, but we can narrow it down to 4 main locations
-    - schema file
-    - server Router files (This is what is fetched / inserted into the database)
-    - Server (If its a new thing we gotta mount the api link thing)
-    - The functions that Loads, Adds, Updates the objects
+  - schema file
+  - server Router files (This is what is fetched / inserted into the database)
+  - Server (If its a new thing we gotta mount the api link thing)
+  - The functions that Loads, Adds, Updates the objects
 
 There are still one thing that i haven't implemented, and its the deletion of images, but we can stall that one for now
 
-## WEEK 6: 
+## WEEK 6:
 
 I planned to work more on the project during class time for this week.
 
@@ -100,52 +124,51 @@ But other than that, I added in a Routing system to help us separate our webpage
 I also kinda thought about the way data is gonna be organized in the database and the possible layout for the admin page.
 ![Database Plans](./images/DatabasePlan.png)
 
-
-
 ## WEEK 5: Website Components
 
 What I did during this week was create some of the components that we listed out on the kanban.
 
 - Island Lists
-    - ![island list](./images/component2.png)
+  - ![island list](./images/component2.png)
 - Island Component (with Sherwin's starter code)
-    - I didn't snap a pic, but it looks like an island
+  - I didn't snap a pic, but it looks like an island
 - Informational Component
-    - ![information](./images/component3.png)
+  - ![information](./images/component3.png)
 - Island Preview
-    - Tags
-    - Island Thumbnail
-    - ![preview](./images/component1.png)
+  - Tags
+  - Island Thumbnail
+  - ![preview](./images/component1.png)
 
 Other than that, I added in Tailwind.css to the project so that it is easier to style individual components.
 
-This week has *not* been it for me.
-
+This week has _not_ been it for me.
 
 ## WEEK 4: Setting Up
 
 My task for this week is to research databases and set up the website.
 
 ### Databases
+
 I created a [Figma Jam](https://www.figma.com/board/xuDRhRUVjItJ5sSZrH4wHU/Databases?node-id=0-1&t=04BX6yEVwJPMQP4k-1) to research 3 of the most promising database services that I could find.
 
 **AirTable DB**
-- Its really good for our client to easily add new entries to the database without knowing any coding. 
-- It also has a decent amount of storage space for its free tier (1 GB). 
-- However, it has a limit of 1000 api calls a month. Considering that we are not *that* experienced with React and professional web development, we are probably gonna end up using all of the quota.
+
+- Its really good for our client to easily add new entries to the database without knowing any coding.
+- It also has a decent amount of storage space for its free tier (1 GB).
+- However, it has a limit of 1000 api calls a month. Considering that we are not _that_ experienced with React and professional web development, we are probably gonna end up using all of the quota.
 - Once we have everything properly setup, we can maybe revisit the idea of switching to this database if we need more space. Otherwise, the client was okay with using other databases as long as we provide an easy way for them to upload and edit information.
 
-
 **MongoDB**
+
 - I kind of worked with this one when I was in cegep. However it has been a while.
 - It has an okayish storage size for the free tier (512 MB)
 - It apparently is a part of something called the MERN stack (Mongo, Express, React, Node.js) which we were gonna use the other 3 for our webpage.
 - It does have an online webpage to access the database, however it is extremely beginner unfriendly. As such, we will need to develop an Admin Page.
 - I will use this to start, since it seems to be well integrated with react JS
 
-
 **MariaDB**
-- This one has a lot of storage *I think* with over 64 TB of space or whatever the hosting site limit is.
+
+- This one has a lot of storage _I think_ with over 64 TB of space or whatever the hosting site limit is.
 - It is also FREE and open source
 - It is technically more ethical
 - But it does seem more difficult and it is a relational database, so it is less flexible.
@@ -165,13 +188,12 @@ I also connected to the MongoDB database, so that it would be easier for us to w
 ![Database Table](./images/DatabaseTable.png)
 
 ### Potential Concerns
+
 Hosting might be an issue, but alledgedly Render can handle hosting a node.js server and the frontend.
 
 Since MongoDB is not very easy to manage, we are gonna have to create a decent UI to handle database operation, this will take away some time working on the project.
 
-
 ---
-
 
 ## WEEK 3: Visual Prototyping
 
@@ -181,16 +203,15 @@ For example, we had an idea of travelling to each island as a png of a unit that
 
 So we decided to try to convey our vision of what the website would look like either through canva or other media.
 We also made it a point to elaborate on these 4 points:
+
 - Navigation
 - Information Presentation
 - Visual / Art
 - Connections
 
-
 I decided to do a little hand-drawn animation, because that felt quicker for me to explain, especially when I am focusing more on the technical aspects of it, as I promised to make the app scalable and easy for the client to add more information.
 
 ![Map Prototype](./images/mapPrototype.gif)
-
 
 **Overview Map:**
 
@@ -210,9 +231,7 @@ Nodes on an island can be color-coded to represent different types of Nodes:
 
 These nodes' colors should remain consistent for all islands
 
-
 When approaching a informational node, it will pop up a little sign and users can click on them to access the Description View.
-
 
 **Visuals / Art:**
 
@@ -223,7 +242,6 @@ When approaching a informational node, it will pop up a little sign and users ca
         Big Image
         Side description
 
-
 **Connections:**
 
     Colored Nodes
@@ -231,20 +249,18 @@ When approaching a informational node, it will pop up a little sign and users ca
     Port Nodes
         Some that are innaccessible by boat can probably use port nodes between islands
 
-
-
 ---
-
 
 ## WEEK 2: Brainstorming
 
 For our first brainstorming task that we did together, we suggested that everyone take 20 minutes reading through all the given resources and write down what we felt was important to include in the project.
 
 Some things that I noted down include:
+
 - History of each Island
 - Island
 - Connections between islands
-- Historical figures 
+- Historical figures
 - Scalable app
 - Local Fauna and Flora
 - Pollution, Social Issues
@@ -258,10 +274,11 @@ We then took turns talking and elaborating about what we found important, and th
 Considering that the project description included a lot of references and a clear goal of an Interactive Map, our biggest concern is the scope and finer details of what our client wants.
 
 Such as:
+
 - Who are our target audience?
 - What context will this be used in?
 - Would they want it to be more artistic or education?
-- Do they want it to be a downloadable app or web browser accessible? 
+- Do they want it to be a downloadable app or web browser accessible?
 - Are they gonna provide us with information about the archipelago or will we have to plan for research time?
 - Do they want a scalable Map (they can add more information themselves / reuse for other projects), or a fixed map for this specific project?
 - Do they want to have different languages?
