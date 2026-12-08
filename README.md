@@ -1,6 +1,22 @@
 # CART470JOURNAL
 
-## (NEW) WEEK 11
+## (NEW) WEEK 12
+
+This week I worked on setting up the deployment of the website on Render, replaced the .env file (cause it got accidentally leaked early), and minor cosmetic updates.
+
+I was originally gonna work on admin password protection, but Tianshun said he will handle that and he did a pretty good job.
+The website looks and functions really great, but idk how to feel about it.
+
+I personally don't mind if it is AI generated, but my main issue is the lack of communication and the violation of our agreements during our in person meetings. We would come up with Figma designs or say what we wanted to do, everyone would agree, then the next week we would end up with 2 wildly different versions with conflicting features which would override work made by other team members at the last second.
+
+For Render, it was pretty easy to setup, it uses the github repository directly and just internally runs the build and hosting commands. With a couple of modifications of the server files, it ran perfectly! It can also track specific branches for the deployment, so i created a new specific branch that we will eventually converge into.
+
+![Render](./images/Render_Stuff.png)
+![Render Dashboard](./images/Render_Dashboard.png)
+
+Render also has its own space to enter in the .env variables as well as other secret files, so we don't have to worry about accidentally leak stuff.
+
+## WEEK 11
 
 This week we met up with the client and worked on getting database data on the website.
 
